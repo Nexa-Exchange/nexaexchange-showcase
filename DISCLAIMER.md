@@ -2,6 +2,8 @@
 
 NexaExchange is a **software engineering simulator and development project**.
 
+> This public repository contains static documentation and diagrams only. It does not host an interactive testnet, application, or API.
+
 It is not presented by this repository as:
 - a live cryptocurrency exchange
 - a bank or deposit-taking service
