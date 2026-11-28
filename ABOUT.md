@@ -1,16 +1,15 @@
 # About this repository
 
-This is the public-facing showcase for NexaExchange.
+This is the public-facing static documentation and diagram showcase for NexaExchange.
 
-NexaExchange is currently a **simulated exchange engineering project**.
+NexaExchange is a simulated exchange engineering project. This repository does not host an interactive testnet, application, or API, and it does not accept assets.
 
 Use this repository for:
 - sanitized architecture
 - simulator milestones
 - public roadmap
-- non-sensitive screenshots
 - documentation
-- collaboration and sponsorship
+- safe collaboration
 
 Do not use it for:
 - private operational source
@@ -20,4 +19,4 @@ Do not use it for:
 - internal incident evidence
 - real-money deposit, withdrawal, or custody claims
 
-The private operational/source repository remains separate.
+The private operational/source code remains separate and is not published here.

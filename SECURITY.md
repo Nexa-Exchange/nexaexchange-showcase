@@ -1,33 +1,15 @@
 # Security
 
+This repository contains public documentation and diagrams only. It does not host the simulator application, an API, or an interactive testnet.
+
 ## Reporting a vulnerability
 
-Please do **not** open a public GitHub issue for a suspected security vulnerability.
+A verified private reporting contact is not currently published for this showcase. Do not post vulnerability details in public GitHub issues or pull requests.
 
-Use the security contact documented by the project owner rather than posting exploit details publicly.
-
-A report should include:
-- affected simulator component
-- concise impact description
-- safe reproduction steps
-- screenshots or logs only when they contain no secrets, tokens, personal data, or private infrastructure details
-
-Never publish:
-- AWS credentials
-- SSH private keys
-- database credentials
-- API keys
-- session tokens
-- environment files
-- internal incident evidence
-- personal or customer data
+For non-sensitive documentation corrections, use a public issue and omit secrets, credentials, access tokens, customer or personal data, and secret-bearing logs. The project owner must publish a monitored private reporting route before inviting private security reports.
 
 ## Scope
 
-This public repository is a sanitized showcase for a simulated exchange engineering project. It is **not** a real-money exchange and does not accept real customer assets.
+This policy covers the public documentation and diagrams in this repository. The private simulator source and any deployed service are outside this repository's scope.
 
-The private operational/source repository remains separate.
-
-## Disclosure
-
-Please allow reasonable time for investigation and remediation before public disclosure.
+Please allow time for investigation and remediation before public disclosure.
