@@ -26,7 +26,7 @@ The current scope uses the diagrams registered in MEDIA.md; simulator screenshot
 
 ## Contacts and optional promotion
 
-- [ ] SECURITY.md points to a private reporting contact that the owner confirms is monitored.
+- [ ] If private security reports are solicited, SECURITY.md names a verified, monitored contact; otherwise SECURITY.md clearly says no private reporting channel is offered.
 - [ ] Sponsor configuration and promotion are absent unless account approval and button visibility are verified.
 - [ ] No profile pin or other promotion is required for the documentation-only scope.
 

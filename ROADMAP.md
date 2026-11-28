@@ -22,9 +22,9 @@ This repository is a static documentation and diagram showcase. It does not host
 
 These items are not required for the current documentation-only scope.
 
-## Remaining owner decision
+## Security reporting scope
 
-A monitored private security-reporting contact is not verified in this repository. Do not invite private security reports until the owner publishes a verified route.
+This documentation-only repository does not solicit private vulnerability reports. Do not publish sensitive details in public issues. If the project later includes application source, an interactive service, or invites private reports, the owner must publish a verified, monitored route first.
 
 ## Separate private project work
 
