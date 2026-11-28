@@ -1,35 +1,33 @@
 # Public Release Checklist
 
-Run this checklist before adding any new file, screenshot, diagram, demo, or document to this public repository.
+Use this checklist before adding or changing public showcase content.
 
-## Text / code
-- [ ] No `.env` file or secret value
-- [ ] No AWS credential or account-sensitive value
-- [ ] No SSH private key
-- [ ] No database URL or password
-- [ ] No API key or session token
-- [ ] No internal incident evidence
-- [ ] No customer or personal data
-- [ ] No wholesale copy of private operational backend source
+## Scope and claims
 
-## Images / video
-- [ ] No secret, token, password, QR code, or private key visible
-- [ ] No browser address bar exposing sensitive URLs or query parameters
-- [ ] No private AWS / infrastructure identifiers
-- [ ] No internal incident details
-- [ ] Simulator-only positioning remains clear
+- [ ] The repository remains static documentation and diagrams only.
+- [ ] No interactive testnet, application, API, account access, or real trading is claimed or linked.
+- [ ] No language implies real deposits, withdrawals, customer custody, or licensed-exchange operation.
+- [ ] The simulator-only boundary is prominent and accurate.
 
-## Safety boundary
-- [ ] No language implying real deposits or withdrawals are available
-- [ ] No language implying real-money trading is live
-- [ ] No language implying customer custody is active
-- [ ] No claim that NexaExchange is a licensed exchange unless that becomes formally true and is independently verified
+## Text and files
 
-## Repository
-- [ ] `.github/FUNDING.yml` points only to the intended GitHub Sponsors account
-- [ ] README still states simulator-only scope
-- [ ] SECURITY.md remains present
-- [ ] CONTRIBUTING.md remains present
-- [ ] Private operational/source repository remains private
+- [ ] No environment files, credentials, keys, tokens, database URLs, private infrastructure identifiers, internal incident evidence, or customer data.
+- [ ] No wholesale copy of private operational backend source.
+- [ ] The private operational/source repository remains separate.
+- [ ] Any claims about project status are clearly distinguished from deployment or acceptance evidence.
 
-If there is any doubt, keep the material private until it is reviewed.
+## Media
+
+The current scope uses the diagrams registered in MEDIA.md; simulator screenshots and video are deferred. If media is added later:
+
+- [ ] Each item is registered in MEDIA.md after public-release review.
+- [ ] No secrets, personal data, sensitive URLs, private infrastructure identifiers, or internal incident details are visible.
+- [ ] Simulator-only positioning remains clear.
+
+## Contacts and optional promotion
+
+- [ ] If private security reports are solicited, SECURITY.md names a verified, monitored contact; otherwise SECURITY.md clearly says no private reporting channel is offered.
+- [ ] Sponsor configuration and promotion are absent unless account approval and button visibility are verified.
+- [ ] No profile pin or other promotion is required for the documentation-only scope.
+
+If any item is uncertain, keep the proposed change in review and do not merge it.

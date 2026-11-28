@@ -1,111 +1,46 @@
 # NexaExchange Showcase
 
-NexaExchange is a **simulated centralized-exchange development project** built to explore exchange architecture, trading workflows, ledger design, matching, operational controls, and security hardening without accepting real customer funds or real cryptocurrency.
+NexaExchange is a simulated exchange engineering project exploring exchange architecture, trading workflows, ledger design, matching, operational controls, and security.
 
-> This public showcase is intentionally separate from the private operational/source repository. It must not contain production credentials, private infrastructure details, internal incident material, or secret-bearing configuration.
+> **Static documentation showcase only.** This repository contains documentation and diagrams. It does not host an interactive testnet, provide accounts or API access, or accept assets. The concepts below are not a claim that a public simulator service is running.
 
-## Current safety boundary
+## Safety boundary
 
-NexaExchange is a simulator.
+NexaExchange does not accept real cryptocurrency or fiat deposits or withdrawals, provide customer custody, or offer real-money trading. Any move beyond simulation requires a separate legal, compliance, custody, security, and operational program.
 
-It does **not** accept:
-- real cryptocurrency deposits or withdrawals
-- fiat deposits or withdrawals
-- real-money trading
-- customer custody
-- real customer assets
+## Concepts explored by the private simulator project
 
-Any future move beyond simulation requires a separate legal, compliance, custody, security, and operational program.
-
-## What the project demonstrates
-
-- Account registration and authentication
+- Account and session management
 - Simulated BTC and USDT balances
 - Double-entry ledger concepts
 - Limit and market orders
-- Price-time-priority matching
-- Partial fills and cancellations
-- Trading fees
-- Trade and order history
+- Price-time-priority matching, partial fills, and cancellations
+- Trading fees and order/trade history
 - Administrative controls and audit concepts
-- Session-security hardening
-- Staging / operational-readiness planning
+
+These describe project work; they are not features available from this documentation repository.
 
 ## High-level architecture
 
-```text
-Browser / React + TypeScript
-          |
-          v
-     Node / Express API
-          |
-   +------+------+
-   |             |
-PostgreSQL     Redis
-   |
-Simulated ledger,
-orders, trades,
-sessions & audit data
-```
+The simulator architecture is conceptually a browser UI connected to an application API, with PostgreSQL and Redis supporting simulated ledger, order, trade, session, and audit data. This overview is not a deployment diagram or public service endpoint.
 
-The public showcase should describe architecture at a high level only. Private hostnames, AWS account details, SSH material, environment values, passwords, tokens, database URLs, and private service identifiers stay out of this repository.
+See [ARCHITECTURE.md](ARCHITECTURE.md) and [VISUALS.md](VISUALS.md) for sanitized diagrams.
 
 ## Technology
 
-- React
-- TypeScript
-- Vite
-- Node.js
-- Express
-- PostgreSQL
-- Redis
-- Docker / containerized development
-- GitHub
-- AWS-hosted staging infrastructure
+The project uses React, TypeScript, Vite, Node.js, Express, PostgreSQL, Redis, Docker, and GitHub. Private infrastructure details are intentionally omitted.
 
 ## Project status
 
-The private project has implemented the core simulator, including accounts, simulated balances, ledger-backed trading, matching, fees, administrative controls, email-provider abstractions, and session-rotation work. Staging, operational validation, independent security review, and other readiness gates remain separate from any real-money production decision.
+The private simulator source and its staging, backup, recovery, and operational-readiness work are maintained separately. This repository does not contain that application source, attest a deployment, or represent that readiness gates have passed.
 
-## Security approach
+## Security
 
-The public showcase must never include:
-- `.env` files
-- AWS credentials
-- SSH private keys
-- API keys
-- access tokens
-- database connection strings
-- production cookies or session tokens
-- internal incident evidence
-- customer data
-- private backend source copied wholesale from the operational repository
+Never publish environment files, credentials, keys, tokens, database connection strings, private infrastructure identifiers, internal incident material, customer data, or private backend source here. See [SECURITY.md](SECURITY.md) for current reporting guidance.
 
-Before publication, every document, screenshot, diagram, and video should receive a public-release review.
+## Public scope
 
-## Roadmap
-
-Public-facing roadmap items may include:
-- simulator staging validation
-- monitoring and backup exercises
-- accessibility validation
-- independent security review
-- operational runbooks
-- continued simulator UX improvements
-
-Real-money features are intentionally outside the current public simulator scope.
-
-## Sponsorship
-
-❤️ **Support the project:** https://github.com/sponsors/Yoyogino
-
-Sponsorship helps fund public documentation, simulator development, testing, security work, infrastructure exercises, and educational engineering resources.
-
-Sponsorship does not represent an investment product, customer deposit, token sale, exchange account, or entitlement to financial returns.
-
-## Public architecture
-
-See [ARCHITECTURE.md](ARCHITECTURE.md) for the sanitized architecture overview.
+This repository is limited to static simulator documentation and diagrams. Screenshots, sponsorship promotion, profile promotion, and an interactive testnet are outside the current scope.
 
 ## Repository guides
 
@@ -118,12 +53,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the sanitized architecture overview.
 - [Public media register](MEDIA.md)
 - [Sanitized public visuals](VISUALS.md)
 
-## Repository boundary
-
-Public showcase repository: `nexaexchange-showcase`  
-Private operational/source repository: `Yoyogino/NexaExchange`
-
-Keep those roles separate.
+The private operational/source code remains separate and is not published here.
 
 ---
 

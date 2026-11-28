@@ -2,6 +2,8 @@
 
 NexaExchange is currently a **simulated exchange engineering project**. This document describes the architecture at a public-safe level.
 
+> **Static documentation only:** this is a conceptual architecture overview. The showcase does not host a running UI, API, or testnet.
+
 ## High-level system
 
 ```text

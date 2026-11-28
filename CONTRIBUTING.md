@@ -2,7 +2,7 @@
 
 NexaExchange is currently a **simulated exchange engineering project**.
 
-The public repository is intended for documentation, portfolio material, architecture discussion, and safe collaboration. The private operational/source repository remains separate.
+The public repository is intended for documentation, portfolio material, architecture discussion, and safe collaboration. It contains no application source or running API; the private operational/source code remains separate.
 
 ## Good contributions
 

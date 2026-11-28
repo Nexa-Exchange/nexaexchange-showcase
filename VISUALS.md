@@ -2,14 +2,16 @@
 
 These diagrams are intentionally sanitized for the public NexaExchange showcase.
 
+> **Static showcase only:** these are conceptual diagrams, not a deployed service or public testnet.
+
 > **Scope:** NexaExchange is a simulated exchange engineering project. These visuals do not represent a live licensed exchange, customer custody service, real-money trading venue, or deposit/withdrawal system.
 
 ## Simulator scope boundary
 
 ```mermaid
 flowchart LR
-    U[Public / Test User] --> UI[Simulator UI]
-    UI --> API[Simulator API]
+    U[Illustrative User] --> UI[Conceptual Simulator UI]
+    UI --> API[Conceptual Simulator API]
     API --> LEDGER[Simulated Ledger]
     API --> MATCH[Matching Engine]
     MATCH --> LEDGER
